@@ -1,1 +1,1 @@
-i will likely never get mdevd working with wlroots - fuck you wlroots, fuck you udev
+this is shit and outdated do not reference
